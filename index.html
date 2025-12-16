@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
+        <title>タイヤキの自己紹介ページ</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <div class="content">
+        <h1>タイヤキの自己紹介ページへようこそ！</h1>
+        <hr>
+        <div class="information">
+        <p>
+            ご覧いただきありがとうございます!!<br>
+            少しでも楽しんでもらえたら嬉しいです!!
+        </p>
+        <h4>【自己紹介】</h4>
+        <div class="preface">
+                <img src="img/IMG_ramen.png" alt="ラーメン好き" width="140" height="180">
+            </div>
+        <p>
+            趣味: 映画鑑賞とラーメン巡り<br>
+            好きな映画: ベストキッド<br>
+            お気に入りのラーメン屋:町田家<br>
+        </p>
+        <h4>【専攻科目】</h4>
+        <p>
+            メジャー:コミュニケーション学<br>
+            マイナー:情報科学
+        </p>
+        <h3>よろしくお願いします!!</h3>
+        <div id="showClock"></div>
+        </div>
+        <hr>
+        </div>
+        <script>
+        var addZero = function(value) {
+            if (value < 10) {
+                value = '0' + value;
+            }
+            return value;
+        };        
+        timerID = setInterval(clock, 100);
+        function clock() {
+            document.getElementById("showClock").innerHTML = getNow();
+        }
+        function getNow() {
+            var now = new Date();
+            var year = now.getFullYear();
+            var month = now.getMonth() + 1;
+            month = addZero(month);
+            var day = now.getDate();
+            day = addZero(day);
+            var dayOfWeek = now.getDay(); 
+            var hour = now.getHours();
+            hour = addZero(hour);
+            var min = now.getMinutes();
+            min = addZero(min);
+            var sec = now.getSeconds();
+            sec = addZero(sec);
+            var daysOfWeek = new Array("日", "月", "火", "水", "木", "金", "土");
+            var s = "【" + year + "/" + month + "/" + day + " (" + daysOfWeek[dayOfWeek] + ") " + hour + ":" + min + ":" + sec + "】"; 
+            return s;
+        }
+    </script>
+    </body>
+</html>

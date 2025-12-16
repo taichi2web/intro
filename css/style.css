@@ -1,0 +1,39 @@
+@import url(sanitize.css);
+.content {
+    text-align: center;
+    background-color: #50c878;
+    width: 600px;
+    margin: 10px auto;
+    border: 8px solid #c0c0c0;
+    padding: 20px;
+}
+.information {
+    padding: 7px 12px;
+}
+h1 {
+    font-size: 28px;
+    margin: 0;
+    color: #000080;
+}
+h3 {
+    font-size: 20px;
+    margin: 0;
+}
+h4 {
+    font-size: 18px;
+    margin: 0;
+    color: #800020;
+}
+p {
+    font-size: 16px;
+    margin: 0;
+}
+
+.preface {
+    margin: 5px;
+}
+#showClock {
+    text-align: center;
+    font-size: 11px;
+    color: #888;
+}
